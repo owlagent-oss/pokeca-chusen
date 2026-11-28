@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "note": "抽選ナビだけに出す抽選。全国分と、東海でまとめサイトから拾った分（要確認。お店の告知で確かめたら verified を付ける）。",
  "items": [
   {
@@ -1110,6 +1110,19 @@
    "buy": "12/21 16:59まで（FUTURISTICは12/22 16:59まで）",
    "condition": "本人認証済み枠か未認証枠のどちらか1つに応募",
    "url": "https://www.pokemoncenter-online.com/news/?id=20261127"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "るるなカード",
+   "item": "30周年パック（ポケカ）",
+   "game": "pokeca",
+   "method": "オンラインショップで応募",
+   "deadline": "2026-12-01",
+   "time": "23:45",
+   "result": "",
+   "buy": "",
+   "condition": "会員・レシート",
+   "url": "https://card.luruna.jp/items/165615393"
   }
  ]
 }
