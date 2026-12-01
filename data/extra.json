@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "note": "抽選ナビだけに出す抽選。全国分と、東海でまとめサイトから拾った分（要確認。お店の告知で確かめたら verified を付ける）。",
  "items": [
   {
@@ -1149,6 +1149,58 @@
    "buy": "12/6〜12/8 閉店時まで",
    "condition": "11/29〜12/2の300円以上の購入・買取レシート（予約レシート不可）、当選時マイナンバーカードで本人確認、ハドウシーカー購入権の過去当選者は不可。東海の店が対象かは要確認",
    "url": "https://x.com/YS_INFO/"
+  },
+  {
+   "pref": "全国・店頭",
+   "shop": "ヤマダデンキ（ヤマダデジタル会員アプリ）",
+   "item": "ムニキスゼロ・ニンジャスピナー・ストームエメラルダ・ハドウシーカー 再販分（ポケカ）",
+   "game": "pokeca",
+   "method": "「ヤマダデジタル会員」アプリから応募（おもちゃ取扱いの指定店舗）",
+   "deadline": "2026-12-02",
+   "time": "23:59",
+   "result": "12/16 12時頃予定",
+   "buy": "12/19〜12/25 閉店まで",
+   "condition": "いずれか1種1BOXまで。2025/4/1〜2026/11/29にヤマダデンキ店舗で購入履歴がある方、またはゴールド会員",
+   "url": "https://www.yamada-denki.jp/service/pointservice/digital-kaiin.html"
+  },
+  {
+   "pref": "全国・店頭（一部店舗）",
+   "shop": "イトーヨーカドー・アリオ（一部店舗）",
+   "item": "30th CELEBRATION BOX・ハドウシーカー 再販分（ポケカ）",
+   "game": "pokeca",
+   "method": "店頭掲示のQRコードからLivePocketで応募（受付12/4 10:00〜）",
+   "deadline": "2026-12-06",
+   "time": "23:59",
+   "result": "",
+   "buy": "12/25〜12/27（抽選券と写真付き身分証が必要）",
+   "condition": "実施しない店舗あり",
+   "url": "https://nyuka-now.com/archives/2459"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "福福トレカ 通販",
+   "item": "30th CELEBRATION BOX（ポケカ）",
+   "game": "pokeca",
+   "method": "Webフォームから応募",
+   "deadline": "2026-12-06",
+   "time": "23:59",
+   "result": "",
+   "buy": "",
+   "condition": "購入履歴がある会員。当選時は郵送",
+   "url": "https://pokemon.fukufukutoreka.com/lottery/33"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "CBトレコロ",
+   "item": "ムニキスゼロ・ニンジャスピナー・ストームエメラルダ（ポケカ）",
+   "game": "pokeca",
+   "method": "オンライン抽選",
+   "deadline": "2026-12-06",
+   "time": "23:59",
+   "result": "",
+   "buy": "",
+   "condition": "会員",
+   "url": "https://www.torecolo.jp/shop/t/t19294/"
   }
  ]
 }
