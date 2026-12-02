@@ -1227,6 +1227,32 @@
    "buy": "AKIBA 12/5〜12/6・新宿西口店 12/6〜12/7",
    "condition": "ビックカメラSuicaカード会員（2024/11/29〜2026/11/29の購入履歴）・マイナンバーカード原本で本人確認",
    "url": "https://nyuka-now.com/archives/2459"
+  },
+  {
+   "pref": "全国・店頭",
+   "shop": "JUMP SHOP 各店",
+   "item": "受け継がれる意志（ワンピース）",
+   "game": "onepiece",
+   "method": "LivePocketで応募",
+   "deadline": "2026-12-05",
+   "time": "23:59",
+   "result": "",
+   "buy": "",
+   "condition": "会員・本人確認",
+   "url": "https://livepocket.jp/p/k-xl2"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "るるなカード",
+   "item": "30周年パック（ポケカ）",
+   "game": "pokeca",
+   "method": "オンライン抽選",
+   "deadline": "2026-12-25",
+   "time": "23:45",
+   "result": "",
+   "buy": "",
+   "condition": "",
+   "url": "https://card.luruna.jp/items/167125203"
   }
  ]
 }
