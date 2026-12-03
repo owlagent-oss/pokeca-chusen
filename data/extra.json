@@ -1265,7 +1265,59 @@
    "result": "",
    "buy": "",
    "condition": "",
-   "url": "https://www.dmm.com/mono/hobby/-/detail/=/cid=c260903633_lo2609/"
+   "url": "https://www.dmm.com/mono/hobby/-/detail/=/cid=c260404066_lo2609/"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "DMM通販",
+   "item": "世界最強の戦士・ヒロインズエディション・ヒロインズエディション vol.2・HEROINES PRECIOUS BOX（ワンピース）",
+   "game": "onepiece",
+   "method": "会員で応募",
+   "deadline": "2026-12-08",
+   "time": "15:00",
+   "result": "",
+   "buy": "",
+   "condition": "",
+   "url": "https://www.dmm.com/mono/hobby/-/detail/=/cid=c260903634_lo2609/"
+  },
+  {
+   "pref": "全国・店頭",
+   "shop": "ゲオ（GEO）",
+   "item": "世界最強の戦士（ワンピース）",
+   "game": "onepiece",
+   "method": "WEB抽選（当選者は店頭で購入）",
+   "deadline": "2026-12-03",
+   "time": "17:59",
+   "result": "",
+   "buy": "",
+   "condition": "会員・本人確認",
+   "url": "https://geo-online.co.jp/news/792"
+  },
+  {
+   "pref": "全国・店頭",
+   "shop": "古本市場・ふるいち 各店",
+   "item": "フュージョンワールド REACH THE GOD FB12・スタートデッキ FS13・FS14（ドラゴンボール）",
+   "game": "dragonball",
+   "method": "アプリ・WEB抽選",
+   "deadline": "2026-12-06",
+   "time": "23:59",
+   "result": "",
+   "buy": "",
+   "condition": "会員・本人確認",
+   "url": "https://www.furu1.net/news/news_information/dbsl20261212"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "るるなカード",
+   "item": "30th CELEBRATION（ポケカ）",
+   "game": "pokeca",
+   "method": "オンライン抽選",
+   "deadline": "2026-12-30",
+   "time": "23:45",
+   "result": "",
+   "buy": "",
+   "condition": "会員・レシート・SNS応募",
+   "url": "https://card.luruna.jp/items/167558822"
   }
  ]
 }
