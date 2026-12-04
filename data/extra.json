@@ -1383,6 +1383,32 @@
    "buy": "",
    "condition": "会員・本人確認",
    "url": "https://cardchusen.com/"
+  },
+  {
+   "pref": "全国・オンライン",
+   "shop": "ナムコパークス オンラインストア",
+   "item": "フュージョンワールド REACH THE GOD FB12（ドラゴンボール）",
+   "game": "dragonball",
+   "method": "オンライン抽選",
+   "deadline": "2026-12-06",
+   "time": "23:59",
+   "result": "",
+   "buy": "",
+   "condition": "会員・本人確認",
+   "url": "https://parks2.bandainamco-am.co.jp/category/ECCL00000066/"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "DMM通販",
+   "item": "フュージョンワールド REACH THE GOD FB12・FB09〜FB11 ほか（ドラゴンボール）",
+   "game": "dragonball",
+   "method": "WEB抽選（DMMアカウントで応募）",
+   "deadline": "2026-12-08",
+   "time": "15:00",
+   "result": "",
+   "buy": "",
+   "condition": "会員",
+   "url": "https://cardchusen.com/"
   }
  ]
 }
