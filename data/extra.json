@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04",
+ "checked": "2026-12-05",
  "note": "抽選ナビだけに出す抽選。全国分と、東海でまとめサイトから拾った分（要確認。お店の告知で確かめたら verified を付ける）。",
  "items": [
   {
@@ -1409,6 +1409,71 @@
    "buy": "",
    "condition": "会員",
    "url": "https://cardchusen.com/"
+  },
+  {
+   "pref": "全国・アプリ（平和堂各店）",
+   "shop": "平和堂 各店",
+   "item": "ハドウシーカー・30th CELEBRATION・ストームエメラルダ・アビスアイ・インフェルノX・MEGAドリームex ほか 再販分（ポケカ）",
+   "game": "pokeca",
+   "method": "HOPアプリで抽選（当選者は店頭で購入）",
+   "deadline": "2026-12-06",
+   "time": "23:59",
+   "result": "",
+   "buy": "店頭",
+   "condition": "HOPアプリ会員",
+   "url": "https://www.heiwado.jp/service/hopapp"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "あみあみ",
+   "item": "30th CELEBRATION・ストームエメラルダ・ニンジャスピナー・メガシンフォニア・メガブレイブ・30th CELEBRATION カードセット9種（ポケカ）",
+   "game": "pokeca",
+   "method": "WEB抽選（当選者はオンライン購入）",
+   "deadline": "2026-12-08",
+   "time": "13:59",
+   "result": "12/10（木）",
+   "buy": "",
+   "condition": "",
+   "url": "https://form.amiami.jp/draw20261204"
+  },
+  {
+   "pref": "全国・店頭（エディオン・トレカキャピタル各店）",
+   "shop": "エディオン・トレカキャピタル 各店",
+   "item": "ハドウシーカー・30th CELEBRATION・ストームエメラルダ・ニンジャスピナー・ムニキスゼロ・スターターセットex ほか（ポケカ）",
+   "game": "pokeca",
+   "method": "WEB抽選（当選者は店頭で購入・1人1回）",
+   "deadline": "2026-12-06",
+   "time": "23:59",
+   "result": "12/24（木）当選者のみSMS",
+   "buy": "店頭",
+   "condition": "会員",
+   "url": "https://edion-cp.com/poke122501"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "プレミアムバンダイ",
+   "item": "EAST BLUE EB-06（ワンピース）",
+   "game": "onepiece",
+   "method": "オンライン抽選",
+   "deadline": "2026-12-10",
+   "time": "23:00",
+   "result": "",
+   "buy": "",
+   "condition": "会員",
+   "url": "https://p-bandai.jp/item/item-1000262408/"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "ファミマオンライン",
+   "item": "スタートデッキ 砂漠の王女と海賊たち ST-37（ワンピース）",
+   "game": "onepiece",
+   "method": "オンライン抽選",
+   "deadline": "2026-12-10",
+   "time": "23:59",
+   "result": "",
+   "buy": "",
+   "condition": "会員",
+   "url": "https://famima-online.family.co.jp/item?itemCode=100164041879616010"
   }
  ]
 }
