@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05",
+ "checked": "2026-12-07",
  "note": "抽選ナビだけに出す抽選。全国分と、東海でまとめサイトから拾った分（要確認。お店の告知で確かめたら verified を付ける）。",
  "items": [
   {
@@ -1474,6 +1474,45 @@
    "buy": "",
    "condition": "会員",
    "url": "https://famima-online.family.co.jp/item?itemCode=100164041879616010"
+  },
+  {
+   "pref": "全国",
+   "shop": "イエローサブマリン各店",
+   "item": "ニンジャスピナー・ストームエメラルダ 購入権（ポケカ）",
+   "game": "pokeca",
+   "method": "店頭抽選（店頭ポスターのQRからLivePocketで応募）",
+   "deadline": "2026-12-09",
+   "time": "20:00",
+   "result": "12/12予定",
+   "buy": "12/13〜12/15 店頭",
+   "condition": "指定期間の300円以上の購入または買取レシートが必要",
+   "url": "https://x.com/YS_INFO/"
+  },
+  {
+   "pref": "全国",
+   "shop": "Joshin（ジョーシン）店頭",
+   "item": "30th CELEBRATION BOX（ポケカ）",
+   "game": "pokeca",
+   "method": "店頭抽選（Joshinアプリ・12/8 10:00受付開始）",
+   "deadline": "2026-12-10",
+   "time": "20:00",
+   "result": "12/12",
+   "buy": "12/12〜12/14 店頭",
+   "condition": "ゴールドスマイルランク以上・1人20パックまで（シュリンクなし）",
+   "url": "https://shop.joshin.co.jp/app/"
+  },
+  {
+   "pref": "全国・アプリ",
+   "shop": "DMMマイカ",
+   "item": "ポケモンカード151（ポケカ）",
+   "game": "pokeca",
+   "method": "WEB抽選（会員）",
+   "deadline": "2026-12-11",
+   "time": "23:59",
+   "result": "",
+   "buy": "",
+   "condition": "",
+   "url": "https://x.com/DMM_Myca/status/2128761235688579390"
   }
  ]
 }
