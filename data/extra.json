@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-16",
  "note": "抽選ナビだけに出す抽選。全国分と、東海でまとめサイトから拾った分（要確認。お店の告知で確かめたら verified を付ける）。",
  "items": [
   {
@@ -1671,6 +1671,79 @@
    "condition": "レシート・SNS応募など",
    "src": "カード抽選まとめ（cardchusen.com）（12/15時点）",
    "url": "https://card.luruna.jp/items/167558822"
+  },
+  {
+   "pref": "全国・店頭（ホビーステーション28店）",
+   "shop": "ホビーステーション（名古屋大須本店・名駅店・名駅2号店・大須万松寺通店ほか）",
+   "item": "30th CELEBRATION 再販（ポケカ）",
+   "game": "pokeca",
+   "method": "WEB抽選（LivePocket・1店舗のみ応募）",
+   "deadline": "2026-12-17",
+   "time": "23:59",
+   "result": "12/24",
+   "buy": "12/28〜1/7 店頭",
+   "condition": "会員・本人確認（マイナンバーカード）",
+   "src": "LivePocketの受付ページで確認（12/16）",
+   "url": "https://livepocket.jp/e/4b2ri",
+   "verified": "2026-12-16"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "ガンギHOBBYSHOP",
+   "item": "ハイクラスパック テラスタルフェスex（ポケカ）",
+   "game": "pokeca",
+   "method": "オンライン抽選",
+   "deadline": "2026-12-16",
+   "time": "23:59",
+   "result": "当選者のみメール",
+   "buy": "",
+   "condition": "会員・X(@MS_GANGI)フォロー＆リポスト",
+   "src": "お店の告知ページで確認（12/16）",
+   "url": "https://www.gangi.co.jp/blog/drawsale-729",
+   "verified": "2026-12-16"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "ドラゴンスター通販",
+   "item": "30th CELEBRATION BOX（ポケカ）",
+   "game": "pokeca",
+   "method": "オンライン抽選",
+   "deadline": "2026-12-16",
+   "time": "23:59",
+   "result": "12/17予定",
+   "buy": "",
+   "condition": "",
+   "src": "カード抽選まとめ（cardchusen.com）・入荷Now（12/16時点）",
+   "url": "https://dorasuta.membercard.jp/lottery"
+  },
+  {
+   "pref": "全国・アプリ",
+   "shop": "ヤマダデンキ（ヤマダデジタル会員アプリ）",
+   "item": "EAST BLUE（ワンピース）",
+   "game": "onepiece",
+   "method": "アプリ抽選",
+   "deadline": "2026-12-16",
+   "time": "23:59",
+   "result": "",
+   "buy": "",
+   "condition": "会員",
+   "src": "カード抽選まとめ（cardchusen.com）・入荷Now（12/16時点）",
+   "url": "https://www.yamada-denki.jp/service/pointservice/digital-kaiin.html"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "るるなカード",
+   "item": "インフェルノX（ポケカ・1/4締切分）",
+   "game": "pokeca",
+   "method": "オンライン抽選",
+   "deadline": "2027-01-04",
+   "time": "23:45",
+   "result": "1/5 10:00以降",
+   "buy": "",
+   "condition": "PAY IDでフォロー・12/1以降500円以上の購入履歴",
+   "src": "お店の商品ページで確認（12/16）",
+   "url": "https://card.luruna.jp/items/168024472",
+   "verified": "2026-12-16"
   }
  ]
 }
