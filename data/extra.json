@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-17",
  "note": "抽選ナビだけに出す抽選。全国分と、東海でまとめサイトから拾った分（要確認。お店の告知で確かめたら verified を付ける）。",
  "items": [
   {
@@ -1745,6 +1745,22 @@
    "src": "お店の抽選ページで確認（12/16）",
    "url": "https://pokemon.fukufukutoreka.com/lottery/35",
    "verified": "2026-12-16"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "SAKURAsaku 2nd（BASE）",
+   "item": "ストームエメラルダ 1BOX（ポケカ）",
+   "game": "pokeca",
+   "method": "オンライン抽選（ブラウザから応募）",
+   "deadline": "2026-12-24",
+   "time": "15:00",
+   "result": "12/25 15:00〜順次メール",
+   "buy": "1月発送",
+   "condition": "会員＋お店のフォロー・クレジットカード払い",
+   "src": "お店の商品ページで確認（12/17）",
+   "checked": "2026-12-17",
+   "url": "https://sakura2026.base.shop/items/168556374",
+   "verified": "2026-12-17"
   }
  ]
 }
