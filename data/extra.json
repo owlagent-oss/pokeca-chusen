@@ -1744,6 +1744,21 @@
    "src": "お店の商品ページで確認（12/16）",
    "url": "https://card.luruna.jp/items/168024472",
    "verified": "2026-12-16"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "福福トレカ 通販",
+   "item": "MEGAドリームex 1BOX（ポケカ）",
+   "game": "pokeca",
+   "method": "オンライン抽選",
+   "deadline": "2026-12-20",
+   "time": "23:59",
+   "result": "12/21頃",
+   "buy": "当選後 12/24 23:59まで",
+   "condition": "会員・購入履歴1回以上",
+   "src": "お店の抽選ページで確認（12/16）",
+   "url": "https://pokemon.fukufukutoreka.com/lottery/35",
+   "verified": "2026-12-16"
   }
  ]
 }
