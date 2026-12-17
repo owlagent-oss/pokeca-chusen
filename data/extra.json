@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17",
+ "checked": "2026-12-18",
  "note": "抽選ナビだけに出す抽選。全国分と、東海でまとめサイトから拾った分（要確認。お店の告知で確かめたら verified を付ける）。",
  "items": [
   {
@@ -1776,6 +1776,54 @@
    "src": "カード抽選まとめ（cardchusen.com）（12/17時点）",
    "checked": "2026-12-17",
    "url": "https://x.com/ds_ikebukur0/status/2132824513658187782"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "ガンギHOBBYSHOP",
+   "item": "黒炎の支配者 30パック入りBOX（ポケカ）",
+   "game": "pokeca",
+   "method": "オンライン抽選",
+   "deadline": "2026-12-23",
+   "time": "23:59",
+   "result": "当選者のみメール",
+   "buy": "",
+   "condition": "会員・X(@MS_GANGI)フォロー＆リポスト",
+   "src": "お店の告知ページで確認（12/18）",
+   "checked": "2026-12-18",
+   "url": "https://www.gangi.co.jp/blog/drawsale-732",
+   "verified": "2026-12-18"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "トレカショップ DANDAN（BASE）",
+   "item": "30th CELEBRATION FUTURISTIC BOX（ポケカ）",
+   "game": "pokeca",
+   "method": "オンライン抽選（応募時にカード決済・落選で取消）",
+   "deadline": "2026-12-21",
+   "time": "23:59",
+   "result": "1/6 20:00以降",
+   "buy": "",
+   "condition": "12/16〜12/21に3,000円以上の購入履歴",
+   "src": "お店の商品ページで確認（12/18）",
+   "checked": "2026-12-18",
+   "url": "https://gamesearch.base.ec/items/168277631",
+   "verified": "2026-12-18"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "SAKURAsaku 2nd（BASE）",
+   "item": "30th CELEBRATION 1BOX（ポケカ・会員限定）",
+   "game": "pokeca",
+   "method": "オンライン抽選",
+   "deadline": "2026-12-24",
+   "time": "15:00",
+   "result": "12/25 15:00以降",
+   "buy": "1月発送",
+   "condition": "メンバーシップ会員",
+   "src": "お店の商品ページで確認（12/18）",
+   "checked": "2026-12-18",
+   "url": "https://sakura2026.base.shop/items/168556556",
+   "verified": "2026-12-18"
   }
  ]
 }
