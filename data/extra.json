@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19",
+ "checked": "2026-12-20",
  "note": "抽選ナビだけに出す抽選。全国分と、東海でまとめサイトから拾った分（要確認。お店の告知で確かめたら verified を付ける）。",
  "items": [
   {
@@ -1935,6 +1935,22 @@
    "src": "入荷Now（12/19時点）",
    "checked": "2026-12-19",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5bkjpEUuMUVV03mqMS9jRtgCO2gnkCoYHKhdpt1LKqEXWqg/viewform"
+  },
+  {
+   "pref": "全国・店頭（竜星のPAO・PAO 関東12店）",
+   "shop": "竜星のPAO・PAO（八王子・立川・町田・中野・大宮・千葉中央・横浜・多摩境・池袋・秋葉原・青梅・堀之内）",
+   "item": "30th CELEBRATION 1BOX 再販（ポケカ）",
+   "game": "pokeca",
+   "method": "WEB抽選（LivePocket・全店で1店舗1応募）",
+   "deadline": "2026-12-20",
+   "time": "23:59",
+   "result": "12/24以降",
+   "buy": "12/27〜12/29 店頭",
+   "condition": "身分証で本人確認・上限に達すると早期終了",
+   "src": "お店の受付ページ（LivePocket）で確認（12/20）",
+   "checked": "2026-12-20",
+   "url": "https://livepocket.jp/e/zbxfr",
+   "verified": "2026-12-20"
   }
  ]
 }
