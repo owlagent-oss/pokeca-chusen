@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "note": "抽選ナビだけに出す抽選。全国分と、東海でまとめサイトから拾った分（要確認。お店の告知で確かめたら verified を付ける）。",
  "items": [
   {
@@ -1967,6 +1967,22 @@
    "checked": "2026-12-20",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBc_04bWO_VdA5BiHnrg0lzModOmA8GNrLjg40yHcbuAUF2w/viewform",
    "verified": "2026-12-20"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "HOBBY BASE (R)（通販）",
+   "item": "30th CELEBRATION BOX（ポケカ）",
+   "game": "pokeca",
+   "method": "Googleフォームで抽選（Googleログイン要）",
+   "deadline": "2026-12-30",
+   "time": "23:59",
+   "result": "12/31 当選者にメール",
+   "buy": "7,200円＋送料700円・1/6までに購入",
+   "condition": "会員登録＋応募開始時点で過去30日以内か応募期間中に購入履歴・1人1回1BOX",
+   "src": "お店の応募フォームで確認（12/21）",
+   "checked": "2026-12-21",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe3LkJTuH2w5HE61jzTujA7YC4EQdaLRhuQcXjvXYSZEwdL1A/viewform",
+   "verified": "2026-12-21"
   }
  ]
 }
