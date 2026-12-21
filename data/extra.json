@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21",
+ "checked": "2026-12-22",
  "note": "抽選ナビだけに出す抽選。全国分と、東海でまとめサイトから拾った分（要確認。お店の告知で確かめたら verified を付ける）。",
  "items": [
   {
@@ -1983,6 +1983,22 @@
    "checked": "2026-12-21",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSe3LkJTuH2w5HE61jzTujA7YC4EQdaLRhuQcXjvXYSZEwdL1A/viewform",
    "verified": "2026-12-21"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "TCG SUCH（BASE）",
+   "item": "インフェルノX 1BOX（ポケカ）",
+   "game": "pokeca",
+   "method": "オンライン抽選（応募時に5,400円の与信確保・落選で返金）",
+   "deadline": "2026-12-25",
+   "time": "21:00",
+   "result": "12/30 21:00以降",
+   "buy": "5,400円＋送料1,000円",
+   "condition": "PAY IDでショップをお気に入り登録",
+   "src": "お店の商品ページで確認（12/22）",
+   "checked": "2026-12-22",
+   "url": "https://shop.tcgsuch.com/items/170349674",
+   "verified": "2026-12-22"
   }
  ]
 }
