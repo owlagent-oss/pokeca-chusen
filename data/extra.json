@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "note": "抽選ナビだけに出す抽選。全国分と、東海でまとめサイトから拾った分（要確認。お店の告知で確かめたら verified を付ける）。",
  "items": [
   {
@@ -1999,6 +1999,54 @@
    "checked": "2026-12-22",
    "url": "https://shop.tcgsuch.com/items/170349674",
    "verified": "2026-12-22"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "福福トレカ 通販",
+   "item": "30th CELEBRATION 1BOX（ポケカ・12/27締切分）",
+   "game": "pokeca",
+   "method": "オンライン抽選",
+   "deadline": "2026-12-27",
+   "time": "23:59",
+   "result": "12/28頃",
+   "buy": "当選後 12/31 23:59まで・送料別",
+   "condition": "会員・購入履歴1回以上",
+   "src": "お店の抽選ページで確認（12/23）",
+   "checked": "2026-12-23",
+   "url": "https://pokemon.fukufukutoreka.com/lottery/36",
+   "verified": "2026-12-23"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "WIN-WINトレカ",
+   "item": "30周年 御三家カードセット 第7弾（キモリ・アチャモ・ミズゴロウ／ポケカ）",
+   "game": "pokeca",
+   "method": "オンライン抽選",
+   "deadline": "2026-12-27",
+   "time": "23:45",
+   "result": "12/29 20:15以降",
+   "buy": "100円・送料無料（当選1名）",
+   "condition": "PAY IDアプリでお店をフォロー",
+   "src": "お店の商品ページで確認（12/23）",
+   "checked": "2026-12-23",
+   "url": "https://winwintcg.theshop.jp/items/169931777",
+   "verified": "2026-12-23"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "SAKURAsaku 2nd（BASE）",
+   "item": "インフェルノX 1BOX（ポケカ・会員限定）",
+   "game": "pokeca",
+   "method": "オンライン抽選（ブラウザから応募）",
+   "deadline": "2026-12-24",
+   "time": "15:00",
+   "result": "12/25 15:00以降",
+   "buy": "11,111円・送料無料・1月発送",
+   "condition": "メンバーシップ会員＋お店のフォロー・クレジットカード払い",
+   "src": "お店の商品ページで確認（12/23）",
+   "checked": "2026-12-23",
+   "url": "https://sakura2026.base.shop/items/168555905",
+   "verified": "2026-12-23"
   }
  ]
 }
