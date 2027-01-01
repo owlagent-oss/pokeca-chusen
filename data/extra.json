@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "note": "抽選ナビだけに出す抽選。全国分と、東海でまとめサイトから拾った分（要確認。お店の告知で確かめたら verified を付ける）。",
  "items": [
   {
@@ -2317,6 +2317,36 @@
    "src": "まとめサイト 入荷Now（1/1）",
    "checked": "2027-01-01",
    "url": "https://shop.joshin.co.jp/app/"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "晴れる屋2通販",
+   "item": "ハドウシーカー BOX（ポケカ）",
+   "game": "pokeca",
+   "method": "WEB抽選（LivePocket・晴れる屋2のLINE会員登録が必要）",
+   "deadline": "2027-01-06",
+   "time": "15:00",
+   "result": "1/12（火）予定",
+   "buy": "1/12〜1/15 15:00（通販発送のみ・1/20以降順次）",
+   "condition": "1人1回・6,000円（税込・送料別）・店頭受取不可",
+   "src": "応募ページ（LivePocket）で確認（1/2）",
+   "checked": "2027-01-02",
+   "url": "https://livepocket.jp/e/3p59a"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "DMMマイカ",
+   "item": "30th CELEBRATION BOX（ポケカ・新春キャンペーン） ※要確認",
+   "game": "pokeca",
+   "method": "WEB",
+   "deadline": "2027-01-07",
+   "time": "23:59",
+   "result": "",
+   "buy": "",
+   "condition": "",
+   "src": "入荷Now（1/2）",
+   "checked": "2027-01-02",
+   "url": "https://myca.dmm.com/campaign/newyear-30th-celebration-2027"
   }
  ]
 }
