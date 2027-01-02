@@ -2347,6 +2347,38 @@
    "src": "入荷Now（1/2）",
    "checked": "2027-01-02",
    "url": "https://myca.dmm.com/campaign/newyear-30th-celebration-2027"
+  },
+  {
+   "pref": "全国",
+   "shop": "MrMax（ミスターマックス）",
+   "item": "世界最強の戦士・決戦の刻・ヒロインズエディション vol.2 BOX（ワンピース）",
+   "game": "onepiece",
+   "method": "アプリ抽選（店頭受取）",
+   "deadline": "2027-01-11",
+   "time": "23:59",
+   "result": "1/19 9:00ごろ（当選者のみ）",
+   "buy": "1/19〜1/31に受取店で",
+   "condition": "応募期間中に税抜3,000円以上の購入・1人1回",
+   "src": "お店のページで確認（1/2）",
+   "checked": "2027-01-02",
+   "url": "https://mrmax.jp/special-campaign/843",
+   "verified": "2027-01-02"
+  },
+  {
+   "pref": "全国・通販",
+   "shop": "HOBBY BASE (R)（通販）",
+   "item": "30th CELEBRATION BOX（ポケカ・1/13締切分）",
+   "game": "pokeca",
+   "method": "Googleフォーム",
+   "deadline": "2027-01-13",
+   "time": "23:59",
+   "result": "",
+   "buy": "当選後1/20まで",
+   "condition": "会員登録と直近30日または期間中の購入履歴・7,200円＋送料700円",
+   "src": "応募ページで確認（1/2）",
+   "checked": "2027-01-02",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScQ4GusrTMtV5B_1TqQt6UXKNChZdUOnIo9vUq_8JCuNMe_OQ/viewform",
+   "verified": "2027-01-02"
   }
  ]
 }
